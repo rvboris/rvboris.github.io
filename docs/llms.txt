@@ -1,0 +1,18 @@
+# Boris Ryabov — Resume
+
+> Frontend/platform engineering leader, 15+ years, Head of Frontend Development at YooMoney, Saint-Petersburg.
+
+## Info
+
+- [Home page](https://rvboris.github.io/) — bilingual landing page (RU default, EN toggle).
+- [Resume EN (PDF)](https://github.com/rvboris/rvboris.github.io/releases/latest/download/resume-en.pdf)
+- [Resume RU (PDF)](https://github.com/rvboris/rvboris.github.io/releases/latest/download/resume-ru.pdf)
+- [Resume EN (Markdown)](https://rvboris.github.io/resume-en.md)
+- [Resume RU (Markdown)](https://rvboris.github.io/resume-ru.md)
+
+Contact: rvboris@mail.ru · [GitHub](https://github.com/rvboris) · [LinkedIn](https://linkedin.com/in/rvboris)
+
+## Optional
+
+- [Full resume, EN + RU in one file (llms-full.txt)](https://rvboris.github.io/llms-full.txt)
+- [Sitemap](https://rvboris.github.io/sitemap.xml)
